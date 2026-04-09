@@ -1,0 +1,10 @@
+# Ignore files
+*/__pycache__/*
+*.pyc
+/i18n/output/*
+/setup/*
+!/setup/setup-aida.exe
+config.ini
+todolist.json
+settings.json
+desktop.ini

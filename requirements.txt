@@ -1,0 +1,11 @@
+ url=https://github.com/DAHORD/AIDA---AI-Daily-Assist/blob/main/requirements.txt
+requests>=2.31.0
+wikipedia-api>=0.5.4
+qrcode[pil]>=7.3
+Pillow>=10.0.0
+pyfiglet>=0.9.post1
+beautifulsoup4>=4.12.2
+lxml>=4.9.2
+rich>=13.4.0
+psutil>=5.9.5
+openai>=0.27.0
